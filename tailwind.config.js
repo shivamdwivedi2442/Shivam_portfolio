@@ -1,14 +1,11 @@
 /** @type {import('tailwindcss').Config} */
 export default {
-  content: [
-    "./index.html",
-    "./src/**/*.{js,jsx}"
-  ],
+  content: ['./index.html', './src/**/*.{js,jsx}'],
   darkMode: 'class',
   theme: {
     extend: {
       fontFamily: {
-          poppins: ['Poppins', 'sans-serif'],
+        poppins: ['Poppins', 'sans-serif'],
       },
       colors: {
         purple: {
@@ -25,17 +22,14 @@ export default {
           950: '#3f0f5c',
         },
         dark: {
-          bg: '#0f1419',
-          surface: '#1a1f2e',
-          card: '#252d3d',
-        }
+          bg: '#0a0e16',
+          surface: '#101624',
+          card: '#161e2f',
+        },
       },
       animation: {
         fadeIn: 'fadeIn 0.6s ease-in-out',
         slideUp: 'slideUp 0.6s ease-out',
-        slideInLeft: 'slideInLeft 0.6s ease-out',
-        slideInRight: 'slideInRight 0.6s ease-out',
-        pulse: 'pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
       },
       keyframes: {
         fadeIn: {
@@ -43,21 +37,9 @@ export default {
           '100%': { opacity: '1' },
         },
         slideUp: {
-          '0%': { transform: 'translateY(30px)', opacity: '0' },
+          '0%': { transform: 'translateY(16px)', opacity: '0' },
           '100%': { transform: 'translateY(0)', opacity: '1' },
         },
-        slideInLeft: {
-          '0%': { transform: 'translateX(-30px)', opacity: '0' },
-          '100%': { transform: 'translateX(0)', opacity: '1' },
-        },
-        slideInRight: {
-          '0%': { transform: 'translateX(30px)', opacity: '0' },
-          '100%': { transform: 'translateX(0)', opacity: '1' },
-        },
-      },
-      backgroundImage: {
-        'gradient-purple': 'linear-gradient(135deg, #7e22ce 0%, #a855f7 100%)',
-        'gradient-dark': 'linear-gradient(135deg, #1a1f2e 0%, #252d3d 100%)',
       },
     },
   },

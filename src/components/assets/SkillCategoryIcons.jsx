@@ -96,3 +96,16 @@ export function OtherSkillsIcon({ className }) {
     </IconShell>
   );
 }
+
+/* DevOps & Cloud — cloud icon */
+export function CloudIcon({ className }) {
+  return (
+    <IconShell className={className} gradientId="gradCloud" from="#818CF8" to="#4F46E5">
+      <g fill="none" stroke="white" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M22 44 a8 8 0 0 1 -1 -15.9 A11 11 0 0 1 42 26.5 a8.8 8.8 0 0 1 1 17.5 Z" />
+        <line x1="32" y1="36" x2="32" y2="48" />
+        <path d="M28 44 L32 48 L36 44" />
+      </g>
+    </IconShell>
+  );
+}
