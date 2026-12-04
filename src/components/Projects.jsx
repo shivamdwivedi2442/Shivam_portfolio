@@ -30,7 +30,7 @@ const botnoob = {
     'PostgreSQL (Supabase)', 'Razorpay API', 'Cloudflare Turnstile', 'GitHub Actions CI/CD', 'AWS EC2',
   ],
   link: 'https://botnoob.new.tg/',
-  github: '', // TODO: paste the Botnoob GitHub repo URL here when it is ready
+  github: 'https://github.com/shivamdwivedi2442/botnoob',
 }
 
 const swiftcart = {
