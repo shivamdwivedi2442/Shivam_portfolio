@@ -37,7 +37,7 @@ const swiftcart = {
   title: 'SwiftCart: Multi-Portal E-Commerce Ecosystem',
   description:
     'A full-stack e-commerce ecosystem featuring robust JWT authentication and a personalized product recommendation engine. The platform seamlessly integrates three dedicated portals: a dynamic buyer storefront, a comprehensive seller dashboard for real-time sales and profit analytics, and a streamlined delivery management app for tracking order fulfillment and logistics earnings.',
-  tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS', 'JWT', 'Vercel'],
+  tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Tailwind CSS', 'JWT', 'Vercel','Next.js'],
   link: 'https://swiftcart-ashen.vercel.app',
   github: 'https://github.com/shivamdwivedi2442/swiftcart',
 }
