@@ -24,8 +24,6 @@ export default function Hero() {
       id="home"
       className="relative min-h-screen flex items-center pt-24 pb-14 px-4 sm:px-6 lg:px-8 overflow-hidden bg-gradient-to-br from-fuchsia-50 via-white to-white dark:from-dark-surface dark:via-dark-bg dark:to-dark-bg"
     >
-      <div className="aurora -top-24 -left-24 w-[420px] h-[420px] bg-fuchsia-500" />
-      <div className="aurora -bottom-32 right-0 w-[480px] h-[480px] bg-teal-400" style={{ animationDelay: '-6s' }} />
       <div className="absolute inset-0 dot-grid text-gray-900 dark:text-gray-100 opacity-[0.07] pointer-events-none" />
 
       <div className="relative max-w-6xl mx-auto w-full grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">

@@ -11,6 +11,7 @@ import Marquee from './components/ui/Marquee'
 import CursorGlow from './components/ui/CursorGlow'
 import ScrollProgress from './components/ui/ScrollProgress'
 import './index.css'
+import SampuBeta from './components/sampu'
 
 const STACK = [
   'React', 'Node.js', 'Express', 'MongoDB', 'PostgreSQL', 'Redis', 'Docker', 'Nginx',
@@ -50,6 +51,7 @@ export default function App() {
         isMenuOpen={isMenuOpen}
         setIsMenuOpen={setIsMenuOpen}
       />
+      <SampuBeta />
 
       <main>
         <Hero />
